@@ -19,11 +19,13 @@ steps:
       - echo "$SSH_PRIVATE_KEY" > /tmp/id_ed25519
       - chmod 400 /tmp/id_ed25519
       - ansible -i ansible/hosts.yml all -a "chdir=/home/chamburr/elements
+        stdin={{lookup('env','SOPS_KEY')}}
         /bin/sh -c 'git fetch --prune && git reset --hard origin/main && git clean -xdf &&
-        SOPS_KEY=$SOPS_KEY SOPS_RECIPIENTS=$SOPS_RECIPIENTS ./scripts/deploy.sh'"
+        SOPS_KEY=\$(cat) SOPS_RECIPIENTS=$SOPS_RECIPIENTS ./scripts/deploy.sh'"
     environment:
       ANSIBLE_FORCE_COLOR: true
       ANSIBLE_HOST_KEY_CHECKING: false
+      ANSIBLE_NO_TARGET_SYSLOG: true
       ANSIBLE_PRIVATE_KEY_FILE: /tmp/id_ed25519
       SSH_PRIVATE_KEY:
         from_secret: ssh_private_key
