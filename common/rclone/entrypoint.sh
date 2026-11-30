@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 apk add --no-cache curl
 
 mkdir -p /etc/rclone

@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 prepare() {
   if [ -z "$1" ]; then
     echo 'Usage: ./scripts/bootstrap.sh name'

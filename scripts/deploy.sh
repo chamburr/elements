@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -eo pipefail
+
 prepare() {
   export SOPS_AGE_KEY="$SOPS_KEY"
   export SOPS_AGE_RECIPIENTS="$SOPS_RECIPIENTS"
