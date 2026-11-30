@@ -1,0 +1,8 @@
+{
+  "packageRules": [
+    {
+      "matchPackageNames": ["ghcr.io/mailu/**"],
+      "groupName": "mailu"
+    }
+  ]
+}
