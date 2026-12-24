@@ -1,7 +1,7 @@
 services:
   helper:
     # yamllint disable-line rule:line-length
-    image: ghcr.io/chamburr/modmail-helper:latest@sha256:d2d130a9facdec54cc6145c962027711f585dfa86ef544ffd86f832c072b43e8
+    image: ghcr.io/chamburr/modmail-helper:latest@sha256:9340f5ede4f4fdf9b3265336aebf6e2af57a78bcaf27fcc1cdaaeaefe32f837e
     restart: unless-stopped
     command:
       - /bin/sh
