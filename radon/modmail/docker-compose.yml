@@ -27,7 +27,7 @@ services:
 
   api:
     # yamllint disable-line rule:line-length
-    image: ghcr.io/chamburr/modmail-api:latest@sha256:3990abbdee8a88a419cc451fb58de76a0797bfb31c4542143b4c6317f04f2f48
+    image: ghcr.io/chamburr/modmail-api:latest@sha256:91724cb28a393c15cbd0d4ce6daf74d21c008bd077718dd71ba1124f40cf89a4
     restart: unless-stopped
     command:
       - /bin/sh
