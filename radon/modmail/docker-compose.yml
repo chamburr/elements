@@ -41,7 +41,7 @@ services:
 
   bot:
     # yamllint disable-line rule:line-length
-    image: ghcr.io/chamburr/modmail-bot:latest@sha256:279319fe8639dbdc8a04b579457cea72807eb5edb4b141de01b90ea189330e4a
+    image: ghcr.io/chamburr/modmail-bot:latest@sha256:6e903f15d50a5bfbc935ce93ad4bbc4bb79068fabf9b070c9aaf0cd19e4a7194
     restart: unless-stopped
     command:
       - /bin/sh
